@@ -1,0 +1,7 @@
+store_id,data_year,days_in_data,usable_days,usable_days_with_zero_visitor_hour
+ST02,2024,366,366,0
+ST02,2025,365,365,0
+ST09,2024,366,366,0
+ST09,2025,365,365,0
+ST10,2024,366,366,0
+ST10,2025,365,365,3

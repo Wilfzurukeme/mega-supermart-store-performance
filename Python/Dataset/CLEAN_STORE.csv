@@ -1,0 +1,4 @@
+StoreID,StoreName,City,Province,BusinessUnit,Division,FloorAreaSqFt,OpeningHour,ClosingHour
+ST02,"Ace Superstore Edmonton",Edmonton,AB,Prairie,West,55279.00,8,20
+ST09,"Ace Superstore Brandon",Brandon,MB,Prairie,Central,13528.00,8,20
+ST10,"Ace Superstore Regina",Regina,SK,Prairie,Central,10033.00,8,20
