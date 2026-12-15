@@ -26,10 +26,44 @@ The project addresses two principal business questions:
 - **Power BI:** Interactive dashboard development.
 - **Jupyter Notebook:** Python analysis environment.
 
-## Project Structure
+## Repository Structure
 
-The repository contains the group's project deliverables and my individual analytical contributions, organised into dedicated folders.
+```text
+mega-supermart-store-performance/
+│
+├── README.md
+│
+├── SQL/
+│   └── Task3_Compiled_SQL_Work.sql
+│
+├── Python/
+│   ├── README.md
+│   ├── Mega_Supermart_Task3_Q2_Annotated(1).ipynb
+│   └── Datasets/
+│       ├── README.md
+│       └── Prepared_Datasets.zip
+│
+├── Data Preparation/
+│   ├── README.md
+│   ├── Data Preparation Handover Report
+│   ├── 01_setup_profiling.sql
+│   ├── 02_cleaning.sql
+│   ├── 03_relationships.sql
+│   └── 04_metrics_views.sql
+│
+├── Question 1/
+│   ├── README.md
+│   └── Question 1 Analysis ZIP
+│
+├── Power BI/
+│   ├── README.md
+│   └── Group3_Task3_Sales_and_Footfall.pbix
+│
+└── Reports/
+    └── README.md
+```
 
+The repository includes individual analytical contributions, group preparation materials, Question 1 analysis and the group's Power BI dashboard.
 ## Individual Contributions
 
 This was a group project involving four members.
